@@ -1,0 +1,1 @@
+I added the Photos section and did some tweaks to the home page photo. 
